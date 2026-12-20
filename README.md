@@ -86,9 +86,6 @@ learning:
 |---|---|---|
 | [**Calvino Docs**](https://github.com/Lexy0825/Italo-Calvino-docs-management) | Portale di documenti per la mia scuola, pensato per girare nella rete locale, con una bacheca interna per gli studenti | PHP · Supabase · Python |
 | [**Top-down tile game**](https://github.com/Lexy0825/tile-based-topDown-game) | Gioco 2D top-down a tile, scritto in Java con architettura a oggetti (OOP) | Java |
-| [**Human recognizer**](https://github.com/Lexy0825/simple-python-human-reconizer) | Riconoscimento facciale in locale con predizione del genere (DeepFace): carichi le foto, alleni il tuo dataset e riconosci i volti in tempo reale | Python |
-| [**AI bot for Minecraft**](https://github.com/Lexy0825/AI-bot-for-minecraft) | Una popolazione di bot controllati da AI dentro un server Minecraft | JavaScript |
-
 <!-- Quando vuoi mostrare ApplyMe, togli i commenti e aggiungi la riga alla tabella qui sopra:
 | [**ApplyMe**](https://applyme-omega.vercel.app) | Web app di job finding con AI agent che adatta CV e profilo a ogni annuncio | ... |
 -->
